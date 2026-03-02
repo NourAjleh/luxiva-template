@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Luxiva - About Us</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2bee6c",
+                        "primary-dark": "#23c258",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "emerald-dark": "#064e3b",
+                        "emerald-light": "#d1fae5",
+                        "text-main": "#111813",
+                        "text-muted": "#61896f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .dark .glass-card {
+            background: rgba(16, 34, 22, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+<script>
+function toggleMobileMenu() {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('hidden');
+}
+</script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main dark:text-gray-100 antialiased selection:bg-primary selection:text-emerald-900">
+<header class="sticky top-0 z-50 w-full glass-nav dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 text-emerald-600 dark:text-primary">
+<svg class="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<span class="text-xl font-bold tracking-tight text-gray-900 dark:text-white">Luxiva</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-600 hover:text-emerald-600 dark:text-gray-300 dark:hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-medium text-gray-600 hover:text-emerald-600 dark:text-gray-300 dark:hover:text-primary transition-colors" href="services.html">Services</a>
+<a class="text-sm font-medium text-emerald-600 dark:text-primary" href="about.html">About Us</a>
+<a class="text-sm font-medium text-gray-600 hover:text-emerald-600 dark:text-gray-300 dark:hover:text-primary transition-colors" href="contact.html">Contact</a>
+</nav>
+<button class="hidden md:inline-flex items-center justify-center px-6 py-2.5 text-sm font-bold text-emerald-900 bg-primary rounded-full hover:bg-primary-dark transition-colors duration-200">
+                Get a Quote
+            </button>
+<button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden fixed top-20 left-0 right-0 bg-white dark:bg-gray-900 shadow-lg z-40 border-b border-gray-100 dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<a href="index.html" onclick="toggleMobileMenu()" class="block py-3 text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-emerald-600 dark:hover:text-primary transition-colors">Home</a>
+<a href="services.html" onclick="toggleMobileMenu()" class="block py-3 text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-emerald-600 dark:hover:text-primary transition-colors">Services</a>
+<a href="about.html" onclick="toggleMobileMenu()" class="block py-3 text-sm font-medium text-emerald-600 dark:text-primary">About Us</a>
+<a href="contact.html" onclick="toggleMobileMenu()" class="block py-3 text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-emerald-600 dark:hover:text-primary transition-colors">Contact</a>
+<button onclick="toggleMobileMenu()" class="w-full mt-4 py-2.5 px-6 text-sm font-bold text-emerald-900 bg-primary rounded-full hover:bg-primary-dark transition-colors">Get a Quote</button>
+</div>
+</div>
+<section class="relative min-h-[600px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Professional cleaning team" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDMa8msRrUC2cIoOAJZj5WB9tSzPrB5dPUCNmxjaKLlw7c3aiknOiqAgGMTCEMwMXXPnNXcLi660acr7H2T6qdSSn8MC-KSAkup96BJkOMCqN-cDEsSSN_--oqqsQvhStGkXwe8T-5We40I0lvx_WxiWEs_2xJTvxmSD5E-752JXtem8ky5CLjQ9xBEvejdo9rvl7Gi8eLn6_pra2hkeV0SOrt1IXwpmTSCNXdpArvcbGtZiK0PN1ufv6ltpVPK235AMbmHmvQ8dk"/>
+<div class="absolute inset-0 bg-emerald-950/70 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent opacity-90"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20">
+<span class="inline-block py-1 px-3 rounded-full bg-primary/20 backdrop-blur-md border border-primary/30 text-primary-dark dark:text-primary text-xs font-bold tracking-wide uppercase mb-6">Our Mission</span>
+<h1 class="text-4xl md:text-6xl font-black tracking-tight text-gray-900 dark:text-white mb-6 drop-shadow-sm">
+            Redefining Cleanliness
+        </h1>
+<p class="max-w-2xl mx-auto text-lg md:text-xl text-gray-700 dark:text-gray-300 font-light leading-relaxed">
+            At Luxiva, we believe a pristine environment is the foundation of well-being. We combine meticulous attention to detail with eco-conscious practices to elevate the standard of your living and working spaces.
+        </p>
+</div>
+</section>
+<main>
+<section class="py-20 bg-background-light dark:bg-background-dark relative">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4">Core Values</h2>
+<div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<div class="glass-card p-8 rounded-3xl text-center hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 mx-auto bg-emerald-100 dark:bg-emerald-900/50 rounded-2xl flex items-center justify-center mb-6 text-emerald-600 dark:text-primary rotate-3 hover:rotate-6 transition-transform">
+<span class="material-symbols-outlined text-4xl">diamond</span>
+</div>
+<h3 class="text-xl font-bold text-emerald-900 dark:text-white mb-3">Uncompromising Quality</h3>
+<p class="text-text-muted dark:text-gray-400 leading-relaxed">
+                        We don't just clean; we restore. Our white-glove service ensures that every corner meets our rigorous 50-point inspection standard.
+                    </p>
+</div>
+<div class="glass-card p-8 rounded-3xl text-center hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 mx-auto bg-emerald-100 dark:bg-emerald-900/50 rounded-2xl flex items-center justify-center mb-6 text-emerald-600 dark:text-primary -rotate-2 hover:-rotate-6 transition-transform">
+<span class="material-symbols-outlined text-4xl">verified_user</span>
+</div>
+<h3 class="text-xl font-bold text-emerald-900 dark:text-white mb-3">Absolute Reliability</h3>
+<p class="text-text-muted dark:text-gray-400 leading-relaxed">
+                        Your trust is our asset. Our vetted professionals arrive on time, every time, respecting your schedule and your privacy.
+                    </p>
+</div>
+<div class="glass-card p-8 rounded-3xl text-center hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="w-16 h-16 mx-auto bg-emerald-100 dark:bg-emerald-900/50 rounded-2xl flex items-center justify-center mb-6 text-emerald-600 dark:text-primary rotate-1 hover:rotate-3 transition-transform">
+<span class="material-symbols-outlined text-4xl">eco</span>
+</div>
+<h3 class="text-xl font-bold text-emerald-900 dark:text-white mb-3">Commitment to Sustainability</h3>
+<p class="text-text-muted dark:text-gray-400 leading-relaxed">
+                        A clean home shouldn't cost the earth. We exclusively use premium, non-toxic, biodegradable products safe for pets and families.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white dark:bg-[#0d1c12] overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="w-full lg:w-1/2 relative">
+<div class="absolute -top-4 -left-4 w-24 h-24 bg-primary/20 rounded-full blur-2xl"></div>
+<div class="absolute -bottom-4 -right-4 w-32 h-32 bg-emerald-600/20 rounded-full blur-3xl"></div>
+<div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white dark:border-emerald-900/30">
+<img alt="Eco-friendly cleaning supplies" class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFMFRtg6_b30CfmIwR-_ntcQvHY51zW-nB5x87BWNXfkkV_TrzZisKZOn4K_ceL4f9uPWvCdsCtLqRgBGuu7aWT74B9crQgKzNbSIE-lGrpyrd6CxtY145ZUiHljOvtRdsJ_Y299se3Olf5Ji4D7qD11izvnbZDObwIRtOc3fBAYnxVOD8dupawQLGIuahQBHHvu_j1M_l8C_MTntCnq9GV5pf1HuY-WVfdyHhj_FnUIvPvJB5g8ITDsWfWILe8ukXxR4voSiWEgE"/>
+</div>
+<div class="absolute bottom-8 -right-4 md:right-8 bg-white dark:bg-emerald-900 p-4 rounded-xl shadow-xl border border-gray-100 dark:border-emerald-800 flex items-center gap-3 animate-bounce" style="animation-duration: 3s;">
+<div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 uppercase font-semibold">Certified</p>
+<p class="font-bold text-gray-900 dark:text-white">Eco-Friendly</p>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2">
+<h2 class="text-3xl md:text-4xl font-black text-emerald-950 dark:text-white mb-6">
+                        The Luxiva Standard
+                    </h2>
+<p class="text-lg text-text-muted dark:text-gray-400 mb-8 leading-relaxed">
+                        We recognized a gap in the market for a cleaning service that truly understands the nuances of luxury care. The Luxiva Standard is our promise to deliver consistency, security, and excellence.
+                    </p>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<div class="mt-1 w-6 h-6 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-emerald-900 text-sm font-bold">check</span>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Vetted &amp; Trained Professionals</h4>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Every team member undergoes rigorous background checks and attends our specialized training academy.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="mt-1 w-6 h-6 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-emerald-900 text-sm font-bold">check</span>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Premium Equipment</h4>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">We utilize HEPA-filter vacuums and hospital-grade microfiber cloths to remove allergens and dust effectively.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="mt-1 w-6 h-6 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-emerald-900 text-sm font-bold">check</span>
+</div>
+<div>
+<h4 class="font-bold text-gray-900 dark:text-white">Customized Care Plans</h4>
+<p class="text-sm text-gray-600 dark:text-gray-400 mt-1">We tailor our checklists to your specific preferences, ensuring your priorities are always met.</p>
+</div>
+</li>
+</ul>
+<div class="mt-10">
+<a class="inline-flex items-center text-emerald-700 dark:text-primary font-bold hover:underline decoration-2 underline-offset-4" href="#">
+                            Meet Our Team <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 bg-emerald-900 text-white relative overflow-hidden">
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 24px 24px;"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-emerald-800">
+<div class="p-4">
+<p class="text-5xl font-black text-primary mb-2">10+</p>
+<p class="text-lg font-medium text-emerald-100">Years Experience</p>
+</div>
+<div class="p-4">
+<p class="text-5xl font-black text-primary mb-2">500+</p>
+<p class="text-lg font-medium text-emerald-100">Happy Clients</p>
+</div>
+<div class="p-4">
+<p class="text-5xl font-black text-primary mb-2">100%</p>
+<p class="text-lg font-medium text-emerald-100">Satisfaction Guarantee</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-emerald-900 text-white dark:bg-background-dark dark:border-t dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-6">
+<div class="w-8 h-8 text-primary">
+<svg class="w-full h-full" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 18.4228L42 11.475V34.3663C42 34.7796 41.7457 35.1504 41.3601 35.2992L24 42V18.4228Z" fill="currentColor" fill-rule="evenodd"></path>
+<path clip-rule="evenodd" d="M24 8.18819L33.4123 11.574L24 15.2071L14.5877 11.574L24 8.18819ZM9 15.8487L21 20.4805V37.6263L9 32.9945V15.8487ZM27 37.6263V20.4805L39 15.8487V32.9945L27 37.6263ZM25.354 2.29885C24.4788 1.98402 23.5212 1.98402 22.646 2.29885L4.98454 8.65208C3.7939 9.08038 3 10.2097 3 11.475V34.3663C3 36.0196 4.01719 37.5026 5.55962 38.098L22.9197 44.7987C23.6149 45.0671 24.3851 45.0671 25.0803 44.7987L42.4404 38.098C43.9828 37.5026 45 36.0196 45 34.3663V11.475C45 10.2097 44.2061 9.08038 43.0155 8.65208L25.354 2.29885Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<span class="text-2xl font-bold tracking-tight">Luxiva</span>
+</div>
+<p class="text-emerald-200/80 text-sm leading-relaxed mb-6">
+                    Setting the gold standard in premium cleaning services for commercial and residential spaces.
+                </p>
+<div class="flex gap-4">
+<a class="w-8 h-8 flex items-center justify-center rounded-full bg-emerald-800 text-emerald-200 hover:bg-primary hover:text-emerald-900 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-8 h-8 flex items-center justify-center rounded-full bg-emerald-800 text-emerald-200 hover:bg-primary hover:text-emerald-900 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-6">Services</h4>
+<ul class="space-y-3">
+<li><a class="text-emerald-200/80 hover:text-primary transition-colors text-sm" href="#">Commercial Cleaning</a></li>
+<li><a class="text-emerald-200/80 hover:text-primary transition-colors text-sm" href="#">Residential Services</a></li>
+<li><a class="text-emerald-200/80 hover:text-primary transition-colors text-sm" href="#">Specialized Care</a></li>
+<li><a class="text-emerald-200/80 hover:text-primary transition-colors text-sm" href="#">Green Cleaning</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-6">Company</h4>
+<ul class="space-y-3">
+<li><a class="text-emerald-200/80 hover:text-primary transition-colors text-sm" href="#">About Us</a></li>
+<li><a class="text-emerald-200/80 hover:text-primary transition-colors text-sm" href="#">Careers</a></li>
+<li><a class="text-emerald-200/80 hover:text-primary transition-colors text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-emerald-200/80 hover:text-primary transition-colors text-sm" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-6">Stay Updated</h4>
+<p class="text-emerald-200/80 text-sm mb-4">Subscribe for tips and exclusive offers.</p>
+<div class="flex gap-2">
+<input class="bg-emerald-800 border-none rounded-lg text-sm text-white placeholder-emerald-400/70 w-full focus:ring-2 focus:ring-primary px-4 py-2" placeholder="Email address" type="email"/>
+<button class="bg-primary text-emerald-900 rounded-lg px-3 hover:bg-emerald-400 transition-colors font-bold">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-emerald-800 mt-16 pt-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-sm text-emerald-200/60">
+<p>© 2023 Luxiva Cleaning Services. All rights reserved.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms</a>
+<a class="hover:text-primary transition-colors" href="#">Sitemap</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
